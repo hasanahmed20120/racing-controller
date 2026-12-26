@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+config.json
+logo_256.png

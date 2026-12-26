@@ -1,0 +1,7 @@
+<svg width="150" height="150" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <rect width="150" height="150" rx="26" fill="#181822"/>
+  <rect width="150" height="150" rx="26" fill="none" stroke="#2d2d3a" stroke-width="1.5"/>
+  <text x="75" y="102" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="82" fill="#e8e8ec">R</text>
+  <rect x="44" y="112" width="62" height="4" rx="2" fill="#d93636"/>
+  <text x="75" y="134" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11" fill="#6b6b78" letter-spacing="2.5">CTRL</text>
+</svg>
